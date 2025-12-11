@@ -1,6 +1,6 @@
 {
-  "homepage": "https://<your-username>.github.io/react-practice",
-  "name": "my-first-react-app",
+  "homepage": "https://mr-samirbhattarai.github.io/react-practice",
+  "name": "movie-recommender",
   "private": true,
   "version": "0.0.0",
   "type": "module",
